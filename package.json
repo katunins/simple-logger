@@ -1,0 +1,10 @@
+{
+  "name": "lan-log-listener",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple HTTP server for receiving logs over local network",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
